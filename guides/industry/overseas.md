@@ -1,5 +1,7 @@
 # Industry · 国外 · 加拿大及其他国家
 
+[浏览加拿大及其他国家板块](https://github.com/orgs/DWAA-Alumni/discussions/categories/%E5%8A%A0%E6%8B%BF%E5%A4%A7%E5%8F%8A%E5%85%B6%E4%BB%96%E5%9B%BD%E5%AE%B6-overseas) · [在此板块发帖](https://github.com/orgs/DWAA-Alumni/discussions/new?category=%E5%8A%A0%E6%8B%BF%E5%A4%A7%E5%8F%8A%E5%85%B6%E4%BB%96%E5%9B%BD%E5%AE%B6-overseas)
+
 ## 怎样向多伦多的校友请教第一份分析岗
 
 先把两份岗位描述并排放好，再用同一项课程经历回答不同团队关心的问题。其他国家的经验请另标国家、城市和年份，方便后来者检索。

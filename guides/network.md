@@ -1,5 +1,7 @@
 # 转岗与同行交流 · 一次 20 分钟的约谈
 
+[浏览同行交流板块](https://github.com/orgs/DWAA-Alumni/discussions/categories/%E5%90%8C%E8%A1%8C%E4%BA%A4%E6%B5%81-networking) · [在此板块发帖](https://github.com/orgs/DWAA-Alumni/discussions/new?category=%E5%90%8C%E8%A1%8C%E4%BA%A4%E6%B5%81-networking)
+
 从审计转向风控，可以先找两份目标职位描述，列出一项能迁移的经验和一项没有把握的技能。带着这两个问题找人聊，比泛泛询问「怎么跳槽」更容易得到具体回答。
 
 ## 中文邀请

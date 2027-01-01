@@ -1,5 +1,7 @@
 # 求职规划 · 把一次课程作业写成简历经历
 
+[浏览求职规划板块](https://github.com/orgs/DWAA-Alumni/discussions/categories/%E6%B1%82%E8%81%8C%E8%A7%84%E5%88%92-job-search) · [在此板块发帖](https://github.com/orgs/DWAA-Alumni/discussions/new?category=%E6%B1%82%E8%81%8C%E8%A7%84%E5%88%92-job-search)
+
 先挑一个具体岗位，圈出招聘说明里最重要的两个动作，例如「清理数据」和「解释结果」。为每个动作找一件自己完成、能当场讲明白的作品。
 
 | 时间 | 任务 | 完成标志 |

@@ -1,5 +1,7 @@
 # Industry · 国内 · 中国大陆
 
+[浏览中国大陆板块](https://github.com/orgs/DWAA-Alumni/discussions/categories/%E4%B8%AD%E5%9B%BD%E5%A4%A7%E9%99%86-mainland-china) · [在此板块发帖](https://github.com/orgs/DWAA-Alumni/discussions/new?category=%E4%B8%AD%E5%9B%BD%E5%A4%A7%E9%99%86-mainland-china)
+
 ## 回国求职，先把三个日期写清楚
 
 假设你在六月完成课程、十月领取学位，而目标岗位九月入职。先整理一份时间表，向招聘方确认具体批次适用的口径。

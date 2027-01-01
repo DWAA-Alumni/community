@@ -1,12 +1,18 @@
 # 参与东财西大校友联合会
 
-**问一个问题、回答一个问题，或留下一段可复用的经验，都是参与。** 无需公开真名、上传证件或登记毕业年份。
+DWAA 面向东财与 Western 合办项目的历届校友。可以使用昵称，无需在公开页面提交身份证明。
 
-## 发帖和投稿
+## 在 Discussions 交流
 
-1. 在仓库 Issues 搜索关键词。已有相同讨论时，直接补充背景或追问。
-2. 点 New issue，选择对应模板。中英文均可。学界帖注明申请阶段，业界帖按目标岗位所在地注明「国内·大陆」「国内·香港」或「国外·国家名」，再补上城市和年份。
-3. 想直接修改文章，可以打开对应的 Markdown 文件，提交 Pull Request，写明改动依据。只想提建议，在 Issues 中贴出相应段落即可。
+1. [搜索已有讨论](https://github.com/orgs/DWAA-Alumni/discussions)，找到相关话题就可以直接回复。也可以[选择板块发帖](https://github.com/orgs/DWAA-Alumni/discussions/new/choose)，中英文均可。
+2. 课程与求职问题请写明具体情境、查过的资料和希望得到的帮助。学界帖注明申请阶段，业界帖按目标工作地点选区。问答类帖子可以把解决问题的回复标记为答案。
+3. [分享项目经历](https://github.com/orgs/DWAA-Alumni/discussions/new?category=%E4%BA%A4%E6%B5%81%E4%B8%8E%E8%AE%A8%E8%AE%BA-community)时，写下当时的选择、采取的行动和结果。[约谈校友](https://github.com/orgs/DWAA-Alumni/discussions/new?category=%E5%90%8C%E8%A1%8C%E4%BA%A4%E6%B5%81-networking)时，说明主题、时长和时区。讨论区公开可见。请勿发布私人联系方式、学号、成绩单或未脱敏的简历。
+
+发帖提纲　[提问](guides/posting-01-question.md) · [经验分享](guides/posting-02-experience.md) · [同行约谈](guides/posting-03-connect.md)
+
+## 维护指南
+
+遇到失效链接、过期资料或栏目建议，请[提交 Issue](https://github.com/DWAA-Alumni/community/issues/new/choose)。也可以直接修改对应的 Markdown 文件并提交 Pull Request，写明改动依据。
 
 ## 维护约定
 

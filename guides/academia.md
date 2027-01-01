@@ -1,5 +1,7 @@
 # Academia · 学界
 
+[浏览学界板块](https://github.com/orgs/DWAA-Alumni/discussions/categories/%E5%AD%A6%E7%95%8C-academia) · [在此板块发帖](https://github.com/orgs/DWAA-Alumni/discussions/new?category=%E5%AD%A6%E7%95%8C-academia)
+
 想读经济学博士、尝试全职研究助理（RA）或博士前研究岗位（Predoc），可以先想清楚下一阶段最想得到哪种训练。这里也欢迎硕博在读者和毕业校友介绍学术求职与教职生活。
 
 | 阶段 | 准备一份什么材料 | 值得问过来人的问题 |

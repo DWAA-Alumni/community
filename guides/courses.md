@@ -1,5 +1,7 @@
 # 课程解读 · 我能跟上这门课吗？
 
+[浏览课程解读板块](https://github.com/orgs/DWAA-Alumni/discussions/categories/%E8%AF%BE%E7%A8%8B%E8%A7%A3%E8%AF%BB-courses) · [在此板块发帖](https://github.com/orgs/DWAA-Alumni/discussions/new?category=%E8%AF%BE%E7%A8%8B%E8%A7%A3%E8%AF%BB-courses)
+
 先找**对应学期、校区和班级**的课程大纲。把硬性选课条件和修课体验分开看。前者要核对校方原文，后者最好问上过同一版本课的人。
 
 ## 以计量经济学为例

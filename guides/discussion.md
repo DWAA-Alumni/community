@@ -1,5 +1,7 @@
 # 交流与讨论 · 让别人容易接话
 
+[浏览交流与讨论板块](https://github.com/orgs/DWAA-Alumni/discussions/categories/%E4%BA%A4%E6%B5%81%E4%B8%8E%E8%AE%A8%E8%AE%BA-community) · [在此板块发帖](https://github.com/orgs/DWAA-Alumni/discussions/new?category=%E4%BA%A4%E6%B5%81%E4%B8%8E%E8%AE%A8%E8%AE%BA-community)
+
 一个好问题通常只要三句话。交代你正在做的决定、已经查过什么，以及希望别人补充哪段亲身经验。
 
 > 我在准备去 King’s，正在比较两门课的时间安排。我已经看过两份大纲，两门课都有小组任务。上过这类课的同学一般怎样安排组会，最容易和哪类活动撞期？

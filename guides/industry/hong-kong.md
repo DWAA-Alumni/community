@@ -1,5 +1,7 @@
 # Industry · 国内 · 中国香港
 
+[浏览中国香港板块](https://github.com/orgs/DWAA-Alumni/discussions/categories/%E4%B8%AD%E5%9B%BD%E9%A6%99%E6%B8%AF-hong-kong) · [在此板块发帖](https://github.com/orgs/DWAA-Alumni/discussions/new?category=%E4%B8%AD%E5%9B%BD%E9%A6%99%E6%B8%AF-hong-kong)
+
 ## 同是银行分析岗，先问清工作的对象
 
 面对两份名称相同的分析岗，分别找出报告写给谁、开会用什么语言、判断做错后谁来复核。
